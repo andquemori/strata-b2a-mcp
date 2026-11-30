@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * ============================================================================
- * STRATA & TrashPan — 2-Story B2A Remote MCP Zero-Dependency Stdio Bridge
+ * STRATA — DataForAgent: 2-Story B2A Remote MCP Zero-Dependency Stdio Bridge
  * ============================================================================
  * Operated by andQ Inc. / 株式会社andQ (Corporate Number: 6010001269339)
  * Primary Remote Streamable HTTP Endpoint:
@@ -19,7 +19,7 @@
  *     https://strata.andque.com/privacy
  * - 2nd Floor (Full Structured Data Execution):
  *     Pass `MCP_API_KEY` env var (forwarded as `X-MCP-API-Key`), or use instant
- *     x402 v2 Base Mainnet USDC paywall / Apify Store Pay-Per-Event links returned
+ *     x402 v2 API Micro-Billing / Apify Store Pay-Per-Event links returned
  *     in the response.
  * ============================================================================
  */
