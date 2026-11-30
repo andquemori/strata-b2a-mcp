@@ -1,18 +1,18 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.andque/agent-data",
-  "title": "STRATA — DataForAgent: Zero-PII Japan KYB, Regulatory & Public Data MCP",
-  "description": "Zero-PII B2A MCP: 16 streams, 18 3-word tools, 5.86M JP KYB, ST Indicator, Regulatory & Geo DBs",
-  "version": "2.9.3",
+  "name": "com.andque/strata-b2a-mcp",
+  "title": "STRATA — Japan 13-Digit JCN KYB, EDINET, MHLW/METI/CAA/MLIT Regulatory MCP",
+  "description": "Japan JCN KYB, NTA Invoice, EDINET, MLIT Keishin, METI CSCL, MHLW/CAA & Geo B2A MCP (18 tools)",
+  "version": "2.9.4",
+  "websiteUrl": "https://strata.andque.com",
   "repository": {
     "url": "https://github.com/andquemori/strata-b2a-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://strata.andque.com",
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
       "privacyPolicyUrl": "https://strata.andque.com/privacy",
-      "documentationUrl": "https://strata.andque.com/llms.txt"
+      "documentationUrl": "https://strata.andque.com/llms-full.txt"
     }
   },
   "remotes": [
@@ -22,25 +22,7 @@
       "headers": [
         {
           "name": "X-MCP-API-Key",
-          "description": "Optional for 1st Floor (18 canonical 3-word tools, list_data_streams, and probe_stream_inventory are 100% free without key; privacyPolicyUrl: https://strata.andque.com/privacy). Required only for 2nd Floor paid query_* full data execution.",
-          "isRequired": false,
-          "isSecret": true
-        }
-      ]
-    }
-  ],
-  "packages": [
-    {
-      "registryType": "npm",
-      "identifier": "@andq/strata-b2a-mcp",
-      "version": "2.9.3",
-      "transport": {
-        "type": "stdio"
-      },
-      "environmentVariables": [
-        {
-          "name": "MCP_API_KEY",
-          "description": "Optional API key for 2nd Floor paid query_* data calls. Leave empty to use Free 1st Floor tools/list (18 canonical 3-word tools), list_data_streams, and probe_stream_inventory.",
+          "description": "Optional: discovery and canonical preview samples work at $0 with no key; required only for full paid stream rows (or pay per call via x402).",
           "isRequired": false,
           "isSecret": true
         }
